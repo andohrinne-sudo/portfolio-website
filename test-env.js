@@ -1,0 +1,1 @@
+console.log("Checking GEMINI_API_KEY..."); if (process.env.GEMINI_API_KEY) { console.log("SUCCESS: Key found. Starts with: " + process.env.GEMINI_API_KEY.substring(0, 4) + "..."); } else { console.log("FAILURE: GEMINI_API_KEY is undefined. Check your .env file placement."); }
